@@ -1,0 +1,22 @@
+{
+  "programs": {
+    "maki": {
+      "name": "Maki",
+      "icon": "my-icons/maki.png",
+      "tint": false
+    },
+    "omp": {
+      "name": "Oh My Pi",
+      "icon": "my-icons/omp.png",
+      "tint": false
+    },
+    "codex": {
+      "icon": "my-icons/openai.svg",
+      "tint": true
+    },
+    "claude": {
+      "icon": "my-icons/claude.svg",
+      "tint": false
+    }
+  }
+}

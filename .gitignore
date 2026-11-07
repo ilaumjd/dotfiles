@@ -12,3 +12,7 @@ lazy-lock.json
 # herdr runtime state (only config.toml should be tracked)
 common/.config/herdr/*
 !common/.config/herdr/config.toml
+
+# herdr-app generated type files in each mod folder
+common/.config/herdr-app/mods/*/gpui-kit.d.ts
+common/.config/herdr-app/mods/*/jsconfig.json
