@@ -4,7 +4,7 @@ import { focused, run, props, closeOverlay, openOverlay, theme, hc, nextCommand,
 
 const shortcuts = [
   ["t", "New tab"], ["n", "New space"], ["x", "Close tab…"], ["w", "Close pane…"],
-  ["\\", "Split right"], ["-", "Split down"], ["g", "Lazygit in a new tab"],
+  ["\\", "Split right"], ["-", "Split down"],
   ["s", "Space picker"], ["e", "Toggle sidebar"], ["f", "Files + nvim"], ["$", "Rename tab"], ["=", "Maximize / restore pane"], ["Ctrl+S", "Send Ctrl+S to terminal"],
 ];
 
@@ -47,7 +47,6 @@ export default class TmuxKeys extends View {
       "[": ["agent.prev", {}],
       "\\": ["pane.split", {pane: target?.pane, direction: "right"}],
       "-": ["pane.split", {pane: target?.pane, direction: "down"}],
-      g: ["tab.new", {space: target?.space, folder: target?.cwd, name: "lazygit", argv: ["lazygit"]}],
       s: ["mod.open", {name: "my-picker"}],
     };
     if (key === "x" || key === "w") {

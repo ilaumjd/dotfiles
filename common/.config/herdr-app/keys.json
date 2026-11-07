@@ -33,7 +33,6 @@
     "cmd-ctrl-s": "send:\u0013",
     "cmd-d": "pane.split:right",
     "cmd-escape": "overlay.close",
-    "cmd-g": "mod.open:tmux-lazygit",
     "cmd-h": "tab.prev",
     "cmd-j": "space.next",
     "cmd-k": "space.prev",
