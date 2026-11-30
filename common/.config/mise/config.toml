@@ -7,22 +7,13 @@ ruby = "3.1.1"
 
 # Editors
 vim = "latest"
-neovim = "latest"
 
 # Language servers
 lua-language-server = "latest"
-"npm:typescript-language-server" = "latest"
-"go:golang.org/x/tools/gopls" = "latest"
-"npm:vscode-langservers-extracted" = "latest"
-
-# Package managers
-"npm:pnpm" = "latest"
-yarn = "latest"
 uv = "latest"
 
 # Build & runtime tools
 just = "latest"
-bun = "latest"
 cocoapods = "latest"
 xcbeautify = "latest"
 
@@ -30,9 +21,6 @@ xcbeautify = "latest"
 stylua = "latest"
 swiftformat = "latest"
 swiftlint = "latest"
-"npm:@fsouza/prettierd" = "latest"
-"go:mvdan.cc/gofumpt" = "latest"
-"go:honnef.co/go/tools/cmd/staticcheck" = "latest"
 
 # Source control & VCS
 git-lfs = "latest"
@@ -83,11 +71,9 @@ claude = "latest"
 jwt = "latest"
 opencode = "latest"
 pi = "latest"
-"npm:@tanstack/intent" = "latest"
 rtk = "latest"
-deno = "latest"
 lima = "latest"
-herdr = "latest"
 codex = "latest"
 tealdeer = "latest"
-oh-my-pi = { version = "latest", rename_exe = "omp" }
+"npm:pake-cli" = "latest"
+"github:tontinton/maki" = "latest"
