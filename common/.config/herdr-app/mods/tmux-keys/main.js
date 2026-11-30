@@ -5,7 +5,7 @@ import { focused, run, props, closeOverlay, openOverlay, theme, hc, nextCommand,
 const shortcuts = [
   ["t", "New tab"], ["n", "New space"], ["x", "Close tab…"], ["w", "Close pane…"],
   ["\\", "Split right"], ["-", "Split down"],
-  ["s", "Space picker"], ["e", "Toggle sidebar"], ["f", "Files + nvim"], ["$", "Rename tab"], ["=", "Maximize / restore pane"], ["Ctrl+S", "Send Ctrl+S to terminal"],
+  ["s", "Space picker"], ["b", "Toggle sidebar"], ["f", "Files + nvim"], ["g", "Git changes"], ["$", "Rename tab"], ["=", "Maximize / restore pane"], ["Ctrl+S", "Send Ctrl+S to terminal"],
 ];
 
 export default class TmuxKeys extends View {
@@ -39,8 +39,9 @@ export default class TmuxKeys extends View {
       n: ["space.new", {}],
       j: ["space.next", {}],
       k: ["space.prev", {}],
-      e: ["layout.toggle", {id: "sidebar"}],
+      b: ["layout.toggle", {id: "sidebar"}],
       f: ["mod.open", {name: "herdr-nvim"}],
+      g: ["mod.open", {name: "gitview-sidebar"}],
       $: ["tab.rename", {id: target?.tab}],
       "=": ["pane.zoom", {pane: target?.pane}],
       "]": ["agent.next", {}],

@@ -65,7 +65,9 @@
     "ctrl-tab": "tab.next",
     "f2": "tab.rename",
     "shift-f2": "space.rename",
-    "cmd-o": "herdr-nvim.pick"
+    "cmd-o": "herdr-nvim.pick",
+    "cmd-shift-g": "mod.open:gitview-sidebar",
+    "cmd-g": "mod.open:gitview-tab"
   },
   "mod:my-picker": {
     "ctrl-j": "my-picker.down",
