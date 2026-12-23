@@ -17,6 +17,7 @@ cask "sf-symbols"
 # Terminal App
 cask "herdr-app"
 cask "ghostty"
+cask "rex-app"
 cask "rio"
 
 # Terminal Workflow
@@ -40,11 +41,10 @@ brew "luajit"
 cask "jackielii/tap/skhd-zig"
 
 # Desktop App
+cask "artcraft-launcher"
 cask "brave-browser"
 cask "ente-auth"
 cask "firefox"
-cask "gridcraft"
-cask "deckcraft"
 cask "handy"
 cask "iina"
 cask "localsend"
