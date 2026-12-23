@@ -58,8 +58,12 @@ vim.lsp.config("ts_ls", {
 })
 vim.lsp.enable("ts_ls")
 
--- gopls — Go LSP (built-in config).
+-- gopls — Go LSP.
 -- Install: go install golang.org/x/tools/gopls@latest
+vim.filetype.add({ extension = { gotmpl = "gotmpl" } })
+vim.lsp.config("gopls", {
+	settings = { gopls = { templateExtensions = { "gotmpl" } } },
+})
 vim.lsp.enable("gopls")
 
 -- jsonls — JSON/JSONC language server.

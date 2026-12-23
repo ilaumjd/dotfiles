@@ -5,6 +5,14 @@
 
 vim.loader.enable()
 
+-- LuaSnip 2.x and dropbar still call these legacy names.
+if vim.nonnil then
+	vim.F.if_nil = vim.nonnil
+end
+if vim.npcall then
+	vim.F.npcall = vim.npcall
+end
+
 ---Plugin URL helper
 ---@param repo string
 ---@return string
